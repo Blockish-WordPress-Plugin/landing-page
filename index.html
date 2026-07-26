@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Blockish — Build WordPress sites with AI</title>
+	<meta name="description" content="Connect Cursor or Claude to WordPress. AI builds the page, you check it, give feedback, and Accept when it looks right. Free to start — add Pro Addons when you need more." />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<div class="page-bg" aria-hidden="true"></div>
+
+	<header class="site-header">
+		<div class="shell header-inner">
+			<a class="brand" href="#top" aria-label="Blockish home">
+				<img class="brand-mark" src="assets/logo.png" width="32" height="32" alt="" />
+				<span class="brand-name">blockish</span>
+			</a>
+			<nav id="site-nav" class="site-nav" data-nav>
+				<a href="#features">Features</a>
+				<a href="#workflow">How it works</a>
+				<a class="nav-accent" href="https://blockish.wowdevs.com" target="_blank" rel="noopener noreferrer">Setup guide</a>
+				<a href="#pricing">Pricing</a>
+				<a href="#download">Get Started</a>
+			</nav>
+			<div class="header-ctas">
+				<a class="btn btn-ghost btn-sm" href="#pricing">Pro Addons</a>
+				<a class="btn btn-primary btn-sm" href="https://wordpress.org/plugins/blockish/" target="_blank" rel="noopener noreferrer">Get Core Free</a>
+			</div>
+			<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+				<span class="nav-toggle-bar"></span>
+				<span class="nav-toggle-bar"></span>
+				<span class="sr-only">Menu</span>
+			</button>
+		</div>
+	</header>
+
+	<main id="top">
+		<!-- Hero — AI IDE loop in Gutenberg -->
+		<section class="hero" aria-labelledby="hero-title">
+			<div class="shell hero-stack">
+				<p class="hero-pill reveal">
+					<span class="hero-pill-dot" aria-hidden="true"></span>
+					Free to start · Link Cursor or Claude in about a minute
+				</p>
+				<h1 id="hero-title" class="hero-title reveal reveal-delay-1">
+					Build your WordPress site
+					<span class="grad-text">with AI — then you decide</span>
+				</h1>
+				<p class="hero-support reveal reveal-delay-2">
+					Ask your AI to build a page. See it in WordPress. Tell it what to change.
+					When it looks right, hit Accept. You and the AI work on the same page — nothing goes live until you say so.
+				</p>
+				<div class="hero-cta reveal reveal-delay-3">
+					<a class="btn btn-primary" href="https://wordpress.org/plugins/blockish/" target="_blank" rel="noopener noreferrer">Get Core Free</a>
+					<a class="btn btn-ghost" href="#pricing">See Pro Addons</a>
+				</div>
+
+				<div class="hero-media reveal reveal-delay-4">
+					<div class="media-window">
+						<div class="media-titlebar">
+							<span class="traffic"><i></i><i></i><i></i></span>
+							<span class="media-filename">blockish-quick-overview-and-how-it-works.mp4</span>
+						</div>
+						<video
+							class="hero-video"
+							controls
+							playsinline
+							preload="metadata"
+						>
+							<source src="assets/demo.mp4" type="video/mp4" />
+							Your browser does not support the video tag.
+						</video>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- AI clients — ecosystem proof, not a count war -->
+		<section class="clients" aria-labelledby="clients-label">
+			<div class="shell">
+				<p id="clients-label" class="clients-label reveal">Works with the AI clients you already use</p>
+				<ul class="client-pills reveal">
+					<li class="client-pill"><strong class="c-cursor">Cursor</strong> <span>IDE</span></li>
+					<li class="client-pill"><strong class="c-claude">Claude</strong> <span>Desktop</span></li>
+					<li class="client-pill"><strong class="c-claude">Claude</strong> <span>Code (CLI)</span></li>
+					<li class="client-pill"><strong class="c-windsurf">Windsurf</strong> <span>IDE</span></li>
+					<li class="client-pill"><strong class="c-cline">Cline</strong> <span>(VS Code)</span></li>
+					<li class="client-pill"><strong class="c-continue">Continue.dev</strong></li>
+					<li class="client-pill"><strong class="c-zed">Zed</strong> <span>Editor</span></li>
+					<li class="client-pill"><strong class="c-cody">Cody</strong> <span>AI</span></li>
+					<li class="client-pill"><strong class="c-goose">Goose</strong> <span>Agent</span></li>
+					<li class="client-pill"><strong class="c-chatgpt">ChatGPT</strong> <span>Desktop</span></li>
+					<li class="client-pill"><strong class="c-codex">Codex</strong></li>
+					<li class="client-pill"><strong class="c-anti">Antigravity</strong> <span>IDE</span></li>
+					<li class="client-pill"><strong class="c-anti">Antigravity</strong> <span>Chat</span></li>
+					<li class="client-pill"><strong class="c-anti">Antigravity</strong> <span>CLI</span></li>
+				</ul>
+			</div>
+		</section>
+
+		<!-- Feature suite — workflow first, dual control -->
+		<section id="features" class="section features" aria-labelledby="features-title">
+			<div class="shell">
+				<header class="section-head center reveal">
+					<h2 id="features-title">Made for AI and for you</h2>
+					<p>Connect your AI, let it build, change what you want, and Accept when you are happy. Everything you need to finish a real site — without drowning in feature lists.</p>
+				</header>
+				<div class="suite-grid">
+					<article class="suite-card reveal">
+						<span class="suite-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 4V2M15 16v-2M8 9h2M20 9h2M17.8 11.8 19 13M17.8 6.2 19 5M12.2 11.8 11 13M12.2 6.2 11 5"/><circle cx="15" cy="9" r="3"/><path d="M5 20a6 6 0 0 1 9.5-4.8"/></svg>
+						</span>
+						<h3>Connect your AI</h3>
+						<p>Link Cursor, Claude, and other AI apps to your WordPress site in a few clicks. Your AI can then build pages on the real site — not in a separate chat box.</p>
+					</article>
+					<article class="suite-card reveal">
+						<span class="suite-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+						</span>
+						<h3>You approve every change</h3>
+						<p>See a preview first. Ask for tweaks in plain language. Hit Accept when it looks good. Nothing publishes until you say yes.</p>
+					</article>
+					<article class="suite-card reveal">
+						<span class="suite-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+						</span>
+						<h3>You can still edit by hand</h3>
+						<p>After the AI builds, open any block and tweak it yourself in the normal WordPress editor. AI and you share the same page.</p>
+					</article>
+					<article class="suite-card reveal">
+						<span class="suite-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+						</span>
+						<h3>Global Class Manager</h3>
+						<p>Save a style once and reuse it everywhere. Change it later and every place that uses it updates together — cleaner and faster pages.</p>
+					</article>
+					<article class="suite-card reveal">
+						<span class="suite-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+						</span>
+						<h3>Motion &amp; interactions</h3>
+						<p>Add simple animations and click actions from the editor. Your AI can set them up too — you can always fine-tune by hand.</p>
+					</article>
+					<article class="suite-card reveal">
+						<span class="suite-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+						</span>
+						<h3>Clean, fast pages</h3>
+						<p>Built on normal WordPress blocks — no heavy page-builder junk. Pages stay light and easy to edit later.</p>
+					</article>
+					<article class="suite-card reveal">
+						<span class="badge badge-pro">Pro Addon</span>
+						<span class="suite-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+						</span>
+						<h3>Visual Query Builder</h3>
+						<p>Show blog posts, products, or any content in a grid or list — without writing code. Great when AI needs to finish a dynamic site.</p>
+					</article>
+					<article class="suite-card reveal">
+						<span class="badge badge-pro">Pro Addon</span>
+						<span class="suite-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+						</span>
+						<h3>Pull in live content</h3>
+						<p>Connect headings, images, and text to real WordPress data (titles, custom fields, and more). AI or you can set it up.</p>
+					</article>
+					<article class="suite-card reveal">
+						<span class="badge badge-pro">Pro Addon</span>
+						<span class="suite-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+						</span>
+						<h3>Show or hide by rules</h3>
+						<p>Show a block only to logged-in users, on certain dates, or for specific pages. Set by AI or by you — easy to change later.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- 1-Click Connection Wizard -->
+		<section id="workflow" class="section wizard" aria-labelledby="workflow-title">
+			<div class="shell">
+				<header class="section-head center reveal">
+					<h2 id="workflow-title">Connect once. Then start building.</h2>
+					<p>A simple wizard links WordPress to your AI app in about a minute — no config files to write by hand.</p>
+				</header>
+
+				<div class="wizard-layout">
+					<div class="wizard-steps">
+						<article class="wizard-step reveal">
+							<div class="wizard-step-head">
+								<span class="wizard-step-num">01</span>
+								<div>
+									<h3>Pick your AI app &amp; computer</h3>
+									<p>Choose the AI you use and your operating system. Blockish prepares the right setup for you.</p>
+								</div>
+							</div>
+							<div class="wizard-ui wizard-selects" aria-hidden="true">
+								<span class="fake-select">Cursor (IDE)</span>
+								<span class="fake-select">macOS</span>
+							</div>
+						</article>
+
+						<article class="wizard-step reveal">
+							<div class="wizard-step-head">
+								<span class="wizard-step-num">02</span>
+								<div>
+									<h3>Generate a secure token</h3>
+									<p>One click creates a WordPress Application Password and prepares the connect command.</p>
+								</div>
+							</div>
+							<div class="wizard-ui wizard-token" aria-hidden="true">
+								<span class="fake-btn">Generate App Password</span>
+								<span class="token-ok"><i></i> Generated</span>
+							</div>
+						</article>
+
+						<article class="wizard-step reveal">
+							<div class="wizard-step-head">
+								<span class="wizard-step-num">03</span>
+								<div>
+									<h3>Paste CLI &amp; connect</h3>
+									<p>Copy the command, paste it in your terminal — your AI is linked to the site.</p>
+								</div>
+							</div>
+							<div class="wizard-cli" aria-hidden="true">
+								<code>$ npx blockish-mcp-cli connect …</code>
+								<span class="fake-copy">Copy</span>
+							</div>
+						</article>
+					</div>
+
+					<aside class="wizard-walkthrough reveal">
+						<div class="walk-video">
+							<video controls playsinline preload="metadata">
+								<source src="assets/demo.mp4" type="video/mp4" />
+							</video>
+						</div>
+						<div class="walk-body">
+							<p class="walk-kicker">60-second guide</p>
+							<h3>Blockish Setup Walkthrough</h3>
+							<p>From the dashboard to a connected AI — then build, tweak, and Accept.</p>
+							<ul class="walk-checks">
+								<li>Create a secure password</li>
+								<li>Run one short command</li>
+								<li>Your AI is connected</li>
+							</ul>
+						</div>
+					</aside>
+				</div>
+			</div>
+		</section>
+
+		<!-- Block list — main blocks only (+ Loop & Pagination with Query Builder); no child items -->
+		<section id="blocks" class="section blocks" aria-labelledby="blocks-title">
+			<div class="shell">
+				<header class="section-head center reveal">
+					<h2 id="blocks-title">Everything you need to finish a site</h2>
+					<p>39 building pieces — Core free, plus Pro Addons for forms and dynamic content. Your AI can place them; you can always edit by hand.</p>
+				</header>
+				<ul class="block-grid reveal">
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></span>
+						<span>Container</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+						<span>Icon</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg></span>
+						<span>Heading</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16M4 12h10M4 18h14"/></svg></span>
+						<span>Paragraph</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="m21 16-4.5-4.5L9 19"/></svg></span>
+						<span>Image</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="8" width="16" height="8" rx="2"/></svg></span>
+						<span>Button</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-2v10l-5-2z"/></svg></span>
+						<span>Video</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M6 12h.01M10 12h8"/></svg></span>
+						<span>Carousel</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="4" width="9" height="16" rx="1"/><rect x="13" y="4" width="9" height="16" rx="1"/><path d="M12 2v20"/></svg></span>
+						<span>Before / After</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16M4 12h10M4 18h16"/></svg></span>
+						<span>Navigation</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16M4 12h16M4 18h16"/><path d="m16 4 2 2-2 2M16 10l2 2-2 2"/></svg></span>
+						<span>Accordion</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M8 5v4"/></svg></span>
+						<span>Tab</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1.2" fill="currentColor"/><circle cx="4" cy="12" r="1.2" fill="currentColor"/><circle cx="4" cy="18" r="1.2" fill="currentColor"/></svg></span>
+						<span>Icon List</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m12 3 2.4 6.5H21l-5.3 4 2 6.5L12 16.5 6.3 20l2-6.5L3 9.5h6.6z"/></svg></span>
+						<span>Rating</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 20V8M12 20V4M17 20v-8"/><path d="M5 20h14"/></svg></span>
+						<span>Counter</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12h16M4 7h10M4 17h7"/><circle cx="18" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg></span>
+						<span>Progress Bar</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></svg></span>
+						<span>Social Icons</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+						<span>Google Map</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v4H4zM4 10h10v10H4z"/></svg></span>
+						<span>Site Title</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h16M4 12h12M4 16h8"/></svg></span>
+						<span>Site Tagline</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="12" r="4"/></svg></span>
+						<span>Site Logo</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16M4 10h14M4 14h10"/><path d="M4 18h6"/></svg></span>
+						<span>Post Title</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16M4 10h16M4 14h12M4 18h8"/></svg></span>
+						<span>Post Excerpt</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="m21 16-4.5-4.5L9 19"/></svg></span>
+						<span>Featured Image</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+						<span>Post Content</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3"/><path d="M5 19a7 7 0 0 1 14 0"/><path d="M16 11h4M18 9v4"/></svg></span>
+						<span>Post Info</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h12M4 17h8"/></svg></span>
+						<span>Query Title</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16M4 10h16M4 14h10M4 18h6"/></svg></span>
+						<span>Archive Description</span>
+					</li>
+					<li class="block-tile">
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 20V10M12 20V4M17 20v-6"/><path d="M5 20h14"/></svg></span>
+						<span>Query Total</span>
+					</li>
+					<li class="block-tile block-tile-pro">
+						<span class="block-badge">Pro</span>
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
+						<span>Form</span>
+					</li>
+					<li class="block-tile block-tile-pro">
+						<span class="block-badge">Pro</span>
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h16M4 12h16M4 16h10"/><rect x="3" y="6" width="18" height="12" rx="2"/></svg></span>
+						<span>Text Field</span>
+					</li>
+					<li class="block-tile block-tile-pro">
+						<span class="block-badge">Pro</span>
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16v12H4z"/><path d="m4 8 8 5 8-5"/></svg></span>
+						<span>Email Field</span>
+					</li>
+					<li class="block-tile block-tile-pro">
+						<span class="block-badge">Pro</span>
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="7" width="16" height="10" rx="2"/><path d="M8 12h.01M12 12h4"/></svg></span>
+						<span>Number Field</span>
+					</li>
+					<li class="block-tile block-tile-pro">
+						<span class="block-badge">Pro</span>
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 13h8M7 17h5"/></svg></span>
+						<span>Textarea</span>
+					</li>
+					<li class="block-tile block-tile-pro">
+						<span class="block-badge">Pro</span>
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="6" height="6" rx="1"/><path d="m5 8 1.2 1.2L9.5 6"/><path d="M12 7h9M12 12h9M3 17h18"/></svg></span>
+						<span>Consent</span>
+					</li>
+					<li class="block-tile block-tile-pro">
+						<span class="block-badge">Pro</span>
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M9 12h6"/></svg></span>
+						<span>Submit</span>
+					</li>
+					<li class="block-tile block-tile-pro">
+						<span class="block-badge">Pro</span>
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span>
+						<span>Query Builder</span>
+					</li>
+					<li class="block-tile block-tile-pro">
+						<span class="block-badge">Pro</span>
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16v4H4zM4 12h16v6H4z"/><path d="M8 14h2M12 14h2"/></svg></span>
+						<span>Loop</span>
+					</li>
+					<li class="block-tile block-tile-pro">
+						<span class="block-badge">Pro</span>
+						<span class="block-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 12H4l4-8 4 8h-4"/><path d="M16 12h4l-4 8-4-8h4"/><path d="M9 12h6"/></svg></span>
+						<span>Pagination</span>
+					</li>
+				</ul>
+			</div>
+		</section>
+
+		<!-- Feature showcases -->
+		<section id="showcase" class="section showcase" aria-labelledby="showcase-title">
+			<div class="shell">
+				<header class="section-head center reveal">
+					<h2 id="showcase-title">Extras when you need a full site</h2>
+					<p>Class Manager is free in Core. Pro Addons unlock forms, dynamic lists, live content, and show/hide rules when you need a fuller site.</p>
+				</header>
+
+				<article class="show-row reveal accent-green">
+					<div class="show-copy">
+						<p class="show-pill">Included free</p>
+						<h3>Global Class Manager</h3>
+						<p>Save a look once — colors, spacing, fonts — and reuse it on any block. You or the AI can apply it.</p>
+						<p>Change the class later and every place that uses it updates together. Cleaner pages, less repeat work.</p>
+						<ul class="show-points">
+							<li>Save styles once, reuse everywhere</li>
+							<li>Update once, stay consistent</li>
+							<li>Lighter, faster pages</li>
+						</ul>
+					</div>
+					<div class="show-mock">
+						<img src="assets/showcase/class-manager.jpg" width="1200" height="900" alt="Global Class Manager UI" loading="lazy" />
+					</div>
+				</article>
+
+				<article class="show-row reveal accent-purple">
+					<div class="show-mock">
+						<img src="assets/showcase/query-builder.jpg" width="1200" height="900" alt="Visual Query Builder UI" loading="lazy" />
+					</div>
+					<div class="show-copy">
+						<p class="show-pill">Pro Addon</p>
+						<h3>Visual Query Builder</h3>
+						<p>Need a blog grid or product list? Build it visually — no code. Your AI can set this up when finishing a bigger site.</p>
+						<p>Filter, sort, and add “next page” controls, then drop the list into any layout.</p>
+						<ul class="show-points">
+							<li>Build lists without code</li>
+							<li>Posts, products, and more</li>
+							<li>Pagination included</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="show-row reveal accent-amber">
+					<div class="show-copy">
+						<p class="show-pill">Pro Addon</p>
+						<h3>Contact &amp; lead forms</h3>
+						<p>Finish real sites with contact, quote, and signup forms — built in Blockish, filled on the front end, saved in WordPress.</p>
+						<p>Your AI can place the form; you can edit fields anytime. Spam protection included.</p>
+						<ul class="show-points">
+							<li>Drag-and-drop form builder</li>
+							<li>Submissions saved in WordPress</li>
+							<li>Honeypot + reCAPTCHA</li>
+						</ul>
+					</div>
+					<div class="show-mock">
+						<img src="assets/showcase/forms.gif" width="1200" height="900" alt="Blockish Forms builder" loading="lazy" />
+					</div>
+				</article>
+
+				<article class="show-row reveal accent-cyan">
+					<div class="show-mock">
+						<img src="assets/showcase/data-mapping.jpg" width="1200" height="900" alt="Dynamic Data Mapping UI" loading="lazy" />
+					</div>
+					<div class="show-copy">
+						<p class="show-pill">Pro Addon</p>
+						<h3>Live content in your design</h3>
+						<p>Hook a heading or image to real site content — post titles, custom fields, and more — without writing PHP.</p>
+						<p>Your AI can wire it up; you can adjust it in the editor anytime.</p>
+						<ul class="show-points">
+							<li>Pull titles and fields automatically</li>
+							<li>Works with popular field plugins</li>
+							<li>See it while you design</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="show-row reveal accent-rose">
+					<div class="show-copy">
+						<p class="show-pill">Pro Addon</p>
+						<h3>Who sees what</h3>
+						<p>Hide or show parts of the page based on login, role, date, page type, or link options.</p>
+						<p>Set simple rules so the right people see the right content — AI or you can create them.</p>
+						<ul class="show-points">
+							<li>Logged in or logged out</li>
+							<li>Dates and link options</li>
+							<li>Per-block control</li>
+						</ul>
+					</div>
+					<div class="show-mock">
+						<img src="assets/showcase/display-rules.jpg" width="1200" height="900" alt="Conditional Display Rules UI" loading="lazy" />
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<!-- Pricing — Core free + Pro Addons (Forms, Dynamicity; no Pro Bundle) -->
+		<section id="pricing" class="section pricing" aria-labelledby="pricing-title">
+			<div class="shell">
+				<header class="section-head center reveal">
+					<p class="eyebrow">Simple, transparent pricing</p>
+					<h2 id="pricing-title">Start free. Add Pro Addons only if you need them.</h2>
+					<p>Core is free forever. Pro Addons are optional upgrades — pick what you need, when you need it. Personal = 1 site. Agency = unlimited sites.</p>
+				</header>
+
+				<div class="price-tabs reveal" role="tablist" aria-label="Plan type">
+					<button type="button" class="price-tab is-active" role="tab" aria-selected="true" data-plan="personal">Personal</button>
+					<button type="button" class="price-tab" role="tab" aria-selected="false" data-plan="agency">Agency</button>
+				</div>
+				<p class="price-tab-note reveal" data-plan-note>
+					<span data-for="personal">Best if you build for yourself — addons cover <strong>1 site</strong>.</span>
+					<span data-for="agency" hidden>Best for freelancers &amp; teams — addons cover <strong>unlimited sites</strong>.</span>
+				</p>
+
+				<div class="price-grid">
+					<article class="price-card reveal">
+						<p class="price-label">Core</p>
+						<h3>Blockish</h3>
+						<p class="price-amount">Free</p>
+						<p class="price-note">Forever · WordPress.org</p>
+						<ul>
+							<li>Connect AI + preview &amp; Accept</li>
+							<li>Blocks + Class Manager</li>
+							<li>Motion &amp; hide on phone/tablet</li>
+							<li>1-click connect wizard</li>
+							<li>Headers, footers &amp; full site editing</li>
+						</ul>
+						<a class="btn btn-ghost" href="https://wordpress.org/plugins/blockish/" target="_blank" rel="noopener noreferrer">Get Core Free</a>
+					</article>
+
+					<article class="price-card featured reveal"
+						data-price-personal="$3.99"
+						data-price-agency="$9.99"
+						data-note-personal="or $24.99/yr · lifetime $59.99 · 1 site"
+						data-note-agency="or $59.99/yr · lifetime $149 · unlimited sites">
+						<p class="price-label">Pro Addon</p>
+						<h3>Forms</h3>
+						<p class="price-amount"><span data-price>$3.99</span><span>/mo</span></p>
+						<p class="price-note" data-note>or $24.99/yr · lifetime $59.99 · 1 site</p>
+						<ul>
+							<li>Contact &amp; lead forms for real sites</li>
+							<li>Easy drag-and-drop builder</li>
+							<li>Save submissions in WordPress</li>
+							<li>Spam protection built in</li>
+							<li data-site-line>1 site license</li>
+						</ul>
+						<a class="btn btn-primary" href="https://blockish.wowdevs.com" target="_blank" rel="noopener noreferrer">Get Forms</a>
+					</article>
+
+					<article class="price-card featured reveal"
+						data-price-personal="$3.99"
+						data-price-agency="$9.99"
+						data-note-personal="or $24.99/yr · lifetime $59.99 · 1 site"
+						data-note-agency="or $59.99/yr · lifetime $149 · unlimited sites">
+						<p class="price-label">Pro Addon</p>
+						<h3>Dynamicity</h3>
+						<p class="price-amount"><span data-price>$3.99</span><span>/mo</span></p>
+						<p class="price-note" data-note>or $24.99/yr · lifetime $59.99 · 1 site</p>
+						<ul>
+							<li>Blog grids, shops &amp; dynamic lists</li>
+							<li>Visual Query Builder</li>
+							<li>Live content from WordPress</li>
+							<li>Show / hide by rules</li>
+							<li data-site-line>1 site license</li>
+						</ul>
+						<a class="btn btn-primary" href="https://blockish.wowdevs.com" target="_blank" rel="noopener noreferrer">Get Dynamicity</a>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- CTA -->
+		<section id="download" class="section cta-band" aria-labelledby="cta-title">
+			<div class="shell">
+				<div class="cta-panel reveal">
+					<div class="cta-glow" aria-hidden="true"></div>
+					<div class="cta-glow cta-glow-2" aria-hidden="true"></div>
+					<div class="cta-grid">
+						<div class="cta-copy">
+							<p class="cta-eyebrow">Ready when you are</p>
+							<h2 id="cta-title">AI builds the page. You say when it’s done.</h2>
+							<p>Install free Blockish, connect Cursor or Claude, and build in WordPress with Accept before anything goes live. Add Pro Addons later if you need them.</p>
+							<div class="cta-actions">
+								<a class="btn btn-cta-primary" href="https://wordpress.org/plugins/blockish/" target="_blank" rel="noopener noreferrer">Download free</a>
+								<a class="btn btn-cta-ghost" href="#pricing">See Pro Addons</a>
+							</div>
+						</div>
+						<div class="cta-card">
+							<p class="cta-card-title">Start in 3 steps</p>
+							<ol class="cta-steps">
+								<li>
+									<span class="cta-step-num">1</span>
+									<div>
+										<strong>Install Blockish</strong>
+										<span>Free on WordPress.org</span>
+									</div>
+								</li>
+								<li>
+									<span class="cta-step-num">2</span>
+									<div>
+										<strong>Connect your AI</strong>
+										<span>Cursor, Claude, and more</span>
+									</div>
+								</li>
+								<li>
+									<span class="cta-step-num">3</span>
+									<div>
+										<strong>Build, tweak, Accept</strong>
+										<span>Nothing live until you approve</span>
+									</div>
+								</li>
+							</ol>
+							<ul class="cta-trust">
+								<li>Free forever core</li>
+								<li>You stay in control</li>
+								<li>No lock-in</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="shell footer-top">
+			<div class="footer-brand">
+				<a class="brand" href="#top">
+					<img class="brand-mark" src="assets/logo.png" width="36" height="36" alt="" />
+					<span class="brand-name">Blockish</span>
+				</a>
+				<p>AI builds the page. You Accept. Same WordPress editor.</p>
+			</div>
+			<div class="footer-col">
+				<h4>Product</h4>
+				<ul>
+					<li><a href="#features">Features</a></li>
+					<li><a href="#showcase">Product</a></li>
+					<li><a href="#workflow">How it works</a></li>
+					<li><a href="#pricing">Pricing</a></li>
+				</ul>
+			</div>
+			<div class="footer-col">
+				<h4>Resources</h4>
+				<ul>
+					<li><a href="https://blockish.wowdevs.com" target="_blank" rel="noopener noreferrer">Documentation</a></li>
+					<li><a href="https://blockish.wowdevs.com" target="_blank" rel="noopener noreferrer">MCP guide</a></li>
+					<li><a href="https://wordpress.org/plugins/blockish/" target="_blank" rel="noopener noreferrer">WordPress.org</a></li>
+				</ul>
+			</div>
+			<div class="footer-col">
+				<h4>Account</h4>
+				<ul>
+					<li><a href="https://blockish.wowdevs.com" target="_blank" rel="noopener noreferrer">Customer portal</a></li>
+					<li><a href="https://blockish.wowdevs.com" target="_blank" rel="noopener noreferrer">Support</a></li>
+					<li><a href="mailto:support@wowdevs.com">support@wowdevs.com</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="shell footer-bottom">
+			<p class="copyright">© <span data-year></span> WowDevs. All rights reserved.</p>
+			<div class="socials">
+				<a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter">X</a>
+				<a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+			</div>
+		</div>
+	</footer>
+
+	<script>
+		(function () {
+			var year = document.querySelector('[data-year]');
+			if (year) year.textContent = String(new Date().getFullYear());
+
+			var toggle = document.querySelector('[data-nav-toggle]');
+			var nav = document.querySelector('[data-nav]');
+			var ctas = document.querySelector('.header-ctas');
+			if (toggle && nav) {
+				toggle.addEventListener('click', function () {
+					var open = nav.classList.toggle('is-open');
+					if (ctas) ctas.classList.toggle('is-open', open);
+					toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+				});
+				nav.querySelectorAll('a').forEach(function (link) {
+					link.addEventListener('click', function () {
+						nav.classList.remove('is-open');
+						if (ctas) ctas.classList.remove('is-open');
+						toggle.setAttribute('aria-expanded', 'false');
+					});
+				});
+			}
+
+			var tabs = document.querySelectorAll('.price-tab');
+			var notePersonal = document.querySelector('[data-plan-note] [data-for="personal"]');
+			var noteAgency = document.querySelector('[data-plan-note] [data-for="agency"]');
+			var pricedCards = document.querySelectorAll('.price-card[data-price-personal]');
+
+			function setPlan(plan) {
+				tabs.forEach(function (tab) {
+					var active = tab.getAttribute('data-plan') === plan;
+					tab.classList.toggle('is-active', active);
+					tab.setAttribute('aria-selected', active ? 'true' : 'false');
+				});
+				if (notePersonal) notePersonal.hidden = plan !== 'personal';
+				if (noteAgency) noteAgency.hidden = plan !== 'agency';
+
+				pricedCards.forEach(function (card) {
+					var price = card.getAttribute('data-price-' + plan);
+					var note = card.getAttribute('data-note-' + plan);
+					var priceEl = card.querySelector('[data-price]');
+					var noteEl = card.querySelector('[data-note]');
+					var siteEl = card.querySelector('[data-site-line]');
+					if (priceEl && price) priceEl.textContent = price;
+					if (noteEl && note) noteEl.textContent = note;
+					if (siteEl) {
+						siteEl.textContent = plan === 'agency' ? 'Unlimited sites license' : '1 site license';
+					}
+				});
+			}
+
+			tabs.forEach(function (tab) {
+				tab.addEventListener('click', function () {
+					setPlan(tab.getAttribute('data-plan') || 'personal');
+				});
+			});
+		})();
+	</script>
+</body>
+</html>
